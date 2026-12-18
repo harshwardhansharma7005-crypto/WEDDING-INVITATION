@@ -1,0 +1,6 @@
+{
+  "name": "Vikash & Varsha — Royal Wedding Invitation",
+  "description": "An interactive, cinematic Indian digital wedding invitation celebrating the union of Vikash Sharma and Varsha Sharma on Wednesday, 27th January, 2027.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
